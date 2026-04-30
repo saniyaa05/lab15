@@ -1,0 +1,11 @@
+{% extends 'accounts/base.html' %}
+
+{% block content %}
+<h2>Тіркелу</h2>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Тіркелу</button>
+</form>
+<p>Аккаунтыңыз бар ма? <a href="{% url 'login' %}">Кіру</a></p>
+{% endblock %}

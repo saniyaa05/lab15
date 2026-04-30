@@ -1,0 +1,15 @@
+{% extends 'accounts/base.html' %}
+
+{% block content %}
+<div class="form-container">
+    <h2>Жазбаны жою</h2>
+    <p>Сіз шынымен де "<strong>{{ post.title }}</strong>" атты жазбаны жойғыңыз келе ме?</p>
+    
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-danger">Иә, жою</button>
+        <br><br>
+        <a href="{% url 'index' %}" style="color: #00d2ff; text-decoration: none;">Жоқ, артқа қайту</a>
+    </form>
+</div>
+{% endblock %}

@@ -1,0 +1,24 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Django Auth</title>
+    <link rel="stylesheet" type="css" href="{% static 'css/qwe.css' %}">
+</head>
+<body>
+    <nav>
+        <a href="{% url 'index' %}">Басты бет</a> | 
+        {% if user.is_authenticated %}
+            <span>Сәлем, <b>{{ user.username }}</b>!</span>
+            <a href="{% url 'logout' %}">Шығу</a>
+        {% else %}
+            <a href="{% url 'login' %}">Кіру</a> | 
+            <a href="{% url 'register' %}">Тіркелу</a>
+        {% endif %}
+    </nav>
+    <hr>
+    {% block content %}
+    {% endblock %}
+</body>
+</html>

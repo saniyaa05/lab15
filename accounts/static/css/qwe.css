@@ -1,0 +1,162 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0f0c29;
+    background: linear-gradient(to right, #24243e, #302b63, #0f0c29);
+    color: white;
+    min-height: 100vh;
+}
+
+/* Навигация - Glassmorphism */
+nav {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 25px;
+    transition: 0.4s ease;
+}
+
+nav a:hover {
+    color: #0f0c29;
+    text-shadow: 0 0 10px #fff;
+}
+
+
+.post-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border-color: #00d2ff;
+}
+
+/* Инпуттар - Неон стиль */
+input, textarea {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 12px 15px;
+    border-radius: 10px;
+    color: white;
+    margin-top: 8px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #00d2ff;
+    box-shadow: 0 0 10px rgba(0, 210, 255, 0.3);
+}
+
+/* Түймелер (Buttons) */
+.btn {
+    background: linear-gradient(45deg, #00d2ff, #3a7bd5);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 50px;
+    border: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.5s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn:hover {
+    box-shadow: 0 0 20px rgba(0, 210, 255, 0.6);
+    transform: scale(1.05);
+}
+
+.btn-danger {
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+}
+
+/* CRUD батырмаларына арналған стиль */
+.actions a {
+    margin-right: 15px;
+    font-size: 0.9rem;
+    color: #aaa;
+    text-decoration: none;
+}
+
+.actions a:hover {
+    color: #fff;
+}/* Басты контейнерді формалар үшін ортаға жинау */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* ФОРМАЛАРДЫ ШЕКТЕУ (Сен сұраған жер осы) */
+form {
+    max-width: 450px; /* Форма енін 450 пиксельден асырмайды */
+    margin: 30px auto; /* Форманы беттің ортасына қояды */
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Инпуттар енді бүкіл экранды алмайды, тек өз формасының ішінде тұрады */
+form p {
+    margin-bottom: 15px;
+}
+
+input, textarea, select {
+    width: 100%; /* Форманың (450px) ішін толық алады */
+    padding: 12px;
+    margin-top: 5px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    color: white;
+    box-sizing: border-box; /* Padding-нен өлшем бұзылмауы үшін */
+}
+
+/* Посттар тізімі тұратын беттегі карточкалар үлкенірек бола беруі үшін */
+.post-card {
+    max-width: 100%; /* Тізім бетінде посттар кеңірек көрінеді */
+    background: rgba(255, 255, 255, 0.03);
+    margin-bottom: 20px;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+/* Түймелерді де жинақы қылу */
+button, .btn {
+    width: 100%; /* Форма ішіндегі батырма толық енмен тұрады */
+    padding: 12px;
+    background: linear-gradient(45deg, #00d2ff, #3a7bd5);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    filter: brightness(1.2);
+    transform: translateY(-2px);
+}

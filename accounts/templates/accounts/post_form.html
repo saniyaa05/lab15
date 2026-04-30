@@ -1,0 +1,11 @@
+{% extends 'accounts/base.html' %}
+
+{% block content %}
+    <h2>Жазбаны өңдеу/қосу</h2>
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Сақтау</button>
+    </form>
+    <a href="{% url 'index' %}">Артқа қайту</a>
+{% endblock %}
